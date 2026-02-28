@@ -1,0 +1,86 @@
+.legend-card {
+    background-color: var(--bg-card);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.legend-image-container {
+    height: 200px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.legend-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.legend-card:hover .legend-image {
+    transform: scale(1.05);
+}
+
+.legend-image-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--saffron-light), var(--maroon));
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding: 1rem;
+}
+
+.legend-category-badge {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: var(--maroon-dark);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-xl);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    box-shadow: var(--shadow-sm);
+}
+
+.legend-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.legend-title {
+    margin-bottom: 0.75rem;
+    font-size: 1.3rem;
+    color: var(--text-primary);
+}
+
+.legend-summary {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.legend-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--saffron-dark);
+    align-self: flex-start;
+    transition: gap var(--transition-fast), color var(--transition-fast);
+}
+
+.legend-link:hover {
+    gap: 0.75rem;
+    color: var(--saffron);
+}
